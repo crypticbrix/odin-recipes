@@ -41,6 +41,8 @@ img {
     display: block;
     margin: 2rem auto;
     border-radius: 10px;
+    width: 600;
+    height: auto;
 }
 
 /* Sektion für die Zutaten und Anweisungen */
