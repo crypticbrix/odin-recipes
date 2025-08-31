@@ -39,10 +39,9 @@ a:hover {
 /* Styling für das Bild */
 img {
     display: block;
-    margin: 2rem auto;
-    border-radius: 10px;
-    width: 66;
-    height: auto;
+    width: 100%;     /* Das Bild füllt die gesamte Breite des Containers */
+    height: auto;    /* Die Höhe wird automatisch angepasst, um das Seitenverhältnis zu bewahren */
+    max-width: 100%; /* Damit das Bild nicht größer wird als der Container */
 }
 
 /* Sektion für die Zutaten und Anweisungen */
