@@ -1,0 +1,45 @@
+/* Allgemeines Styling für den Dark Mode */
+body {
+    background-color: #121212; /* sehr dunkles Grau */
+    color: #ffffff; /* Weißer Text */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 2rem;
+}
+
+/* Überschrift */
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #f5f5f5;
+}
+
+/* Liste zentrieren */
+ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Styling für "Button-artige" Links */
+li a {
+    display: inline-block;
+    background-color: #1f1f1f; /* dunkles Grau */
+    color: #ffffff;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border: 2px solid #333333;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+/* Hover-Effekt für Buttons */
+li a:hover {
+    background-color: #333333;
+    border-color: #555555;
+    transform: scale(1.05);
+}
